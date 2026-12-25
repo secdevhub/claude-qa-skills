@@ -1,0 +1,11 @@
+{
+  "name": "qa-skills",
+  "version": "0.1.0",
+  "description": "QA methods for AI-assisted work that go past unit tests: check the legal values in a codebase against their sources, grade rules drawn from video analytics by evidence, and turn a repository's fixed defects into accurate, sanitised case files. Every method ends with an independent re-check.",
+  "author": {
+    "name": "Secure DevHub",
+    "url": "https://secdevhub.com"
+  },
+  "homepage": "https://github.com/secdevhub/claude-qa-skills",
+  "license": "MIT"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "secdevhub-qa-skills",
+  "owner": {
+    "name": "Secure DevHub",
+    "url": "https://secdevhub.com"
+  },
+  "plugins": [
+    {
+      "name": "qa-skills",
+      "source": "./",
+      "description": "QA skills that go past unit tests: law-vs-code check, retention autopsy and defect case files, each with an independent re-check built in."
+    }
+  ]
+}
