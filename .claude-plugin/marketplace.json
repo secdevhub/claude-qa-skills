@@ -8,7 +8,7 @@
     {
       "name": "qa-skills",
       "source": "./",
-      "description": "QA skills that go past unit tests: law-vs-code check, retention autopsy and defect case files, each with an independent re-check built in."
+      "description": "QA skills that go past unit tests: law-vs-code check, retention autopsy, defect case files and synthetic-day reconciliation, each with an independent re-check built in."
     }
   ]
 }

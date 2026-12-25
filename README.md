@@ -14,6 +14,7 @@ The checks that reviewer forced are now steps in the skill.
 | [`qa-law-vs-code`](skills/qa-law-vs-code/SKILL.md) | Every rate, threshold, cap, day count and penalty a codebase attributes to law, against the current official source | A discrepancy sheet for a tax, labour or legal advisor. Report only: it never changes a value |
 | [`qa-retention-autopsy`](skills/qa-retention-autopsy/SKILL.md) | Where and why viewers leave your short-form videos, and whether the "rules" drawn from analytics hold up | A rulebook where every rule is graded supported / weak / unsupported, with counter-examples, plus a safe-now and a test-first list |
 | [`qa-defect-casefiles`](skills/qa-defect-casefiles/SKILL.md) | A repository's own fixed defects, the kind that compiled, passed and deployed while silently wrong, turned into teaching cases | Sanitised case files with a private appendix, each repro checked to really fail, ranked by where it teaches best |
+| [`qa-synthetic-day`](skills/qa-synthetic-day/SKILL.md) | Whether the services of a multi-service system still agree after one simulated business day, edge cases included, on a local isolated stack | An invariant table (expected vs actual, read through each service's own API) and numbered findings with repro steps and numbers |
 
 ## Why these exist
 
@@ -28,6 +29,9 @@ A first pass at any of these jobs produces confident, wrong answers.
 - A set of forty defect write-ups passed a keyword scan for private names. A full read still found one detail that
   identified the deployment, six code examples that did not demonstrate their bug, and three near misses written up as
   if they had happened in production.
+- A simulated day passed thirteen checks between billing, stock and the ledger. The books agreed with each other because
+  every side had recorded the same wrong thing; only a check tying what was billed to what physically left the shelf
+  showed it.
 
 So the skills make you trace before you judge, label your sources and your evidence honestly, list the counter-examples
 beside each claim, and hand the result to a reviewer before anyone acts on it.
@@ -48,7 +52,7 @@ Requirements: `qa-retention-autopsy` ships one helper, `confound.py`, which need
 ## Project notes
 
 Each skill reads a `LOCAL.md` beside its `SKILL.md` if you add one. Put your own specifics there: the names of your
-annotations and stores, your regulators and source sites, your channels, your thresholds. Keep that file out of any
+annotations and stores, your regulators and source sites, your channels, your thresholds, your stack's start commands. Keep that file out of any
 public copy. With a plugin install, copy the skill into `.claude/skills/` if you want a `LOCAL.md` beside it, because the plugin cache is replaced on update.
 
 ## Licence
