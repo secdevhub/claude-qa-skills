@@ -1,7 +1,7 @@
 {
   "name": "qa-skills",
-  "version": "0.2.0",
-  "description": "QA methods for AI-assisted work that go past unit tests: check the legal values in a codebase against their sources, grade rules drawn from video analytics by evidence, turn a repository's fixed defects into accurate, sanitised case files, and reconcile the books of a multi-service system after a simulated business day. Every method ends with an independent re-check.",
+  "version": "0.3.0",
+  "description": "QA methods for AI-assisted work that go past unit tests: check the legal values in a codebase against their sources, grade rules drawn from video analytics by evidence, turn a repository's fixed defects into accurate, sanitised case files, reconcile the books of a multi-service system after a simulated business day, and measure whether the tests on money code would notice a one-character change. Every method ends with an independent re-check.",
   "author": {
     "name": "Secure DevHub",
     "url": "https://secdevhub.com"
